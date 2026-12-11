@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.0
+
+### New Features
+- **Remote folder compare over SSH/SFTP, FTP and FTPS.** Compare a local folder against a server — or one server against another — from the new "Compare Server Folders" panel (toolbar and welcome screen). Server credentials are stored in the operating system keychain, SSH host keys are verified on first connection, and plaintext FTP connections show an explicit security warning. Files up to 10MB are compared by content; larger files fall back to size and modification time.
+- **Server-side `.gitignore` is respected.** Remote folders apply their own `.gitignore` chain (nested files included) during comparison, matching local behavior.
+- **Large files are no longer hidden from the tree.** Files over 10MB now appear in the directory tree and are compared by size/date instead of being downloaded; a tooltip explains why their content wasn't fetched.
+
+### Bug Fixes
+- Fixed remote comparison always failing with "path scheme ... does not match profile" when a server profile was configured
+- Fixed the Delete button in the server panel being unreadable (red text on red background)
+- Fixed inputs auto-capitalizing typed text (for example "test" became "Test")
+- Clearer error message when an FTPS server's certificate cannot be trusted, including how to trust a private or self-signed certificate
+
+---
+
+## v0.1.30
+
+### New Features
+- **Visible update progress.** Automatic updates now show an in-app banner with the new version, download size and percentage, a verifying phase, and a retry action if the download fails. Previously the app asked for confirmation in a native dialog and then installed silently, so a slow download looked like a hang.
+
+---
+
 ## v0.1.29
 
 ### Bug Fixes

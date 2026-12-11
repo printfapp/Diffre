@@ -44,6 +44,21 @@ A fast, local file and folder diff tool — like Beyond Compare, built for the d
 - Manual pairing via Pick Counterpart for one-off cases
 - Paired files shown with ↔ icon in the directory tree
 
+**Remote Compare (SFTP / FTP / FTPS)**
+- Compare a local folder with a remote server — or two servers against each other
+- Connection profiles for SFTP, FTP and FTPS (explicit TLS); passwords stay in the OS Keychain
+- SFTP host-key confirmation on first use (TOFU); FTPS validates against built-in roots,
+  with `DIFFRE_FTPS_ROOT_CERT` for private CAs / self-signed servers
+- Same tree, status filters and content (blake3) compare as local folders — remote files
+  are downloaded through a content cache; files over 10 MB are compared by size/date only
+  (hover a tree row to see the hint), matching the local size cap
+- Saving writes back to the server (atomic for SFTP; staging + rename for FTP/FTPS so a
+  half-written file never replaces the original)
+- Remote `.gitignore` files are fetched level by level (best-effort) and applied
+  with full git precedence (deeper file wins, `!` negations included); custom glob
+  patterns apply on both sides. Server-side `.ignore` / `.git/info/exclude` files
+  are not fetched yet
+
 **CLI**
 - Open diffs directly from the terminal: `diffre file1 file2` or `diffre dir1 dir2`
 
