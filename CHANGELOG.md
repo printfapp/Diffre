@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.2.0
+## v0.2.1
 
 ### New Features
 - **Remote folder compare over SSH/SFTP, FTP and FTPS.** Compare a local folder against a server — or one server against another — from the new "Compare Server Folders" panel (toolbar and welcome screen). Server credentials are stored in the operating system keychain, SSH host keys are verified on first connection, and plaintext FTP connections show an explicit security warning. Files up to 10MB are compared by content; larger files fall back to size and modification time.
