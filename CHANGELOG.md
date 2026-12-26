@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.3.0
+
+### New Features
+- **The entire folder tree appears as soon as you open a folder.** Diffre now scans the whole tree in the background instead of only the top level. Differences are confirmed by file content while you browse — unconfirmed entries show `?` until then — with live progress and a Cancel button. The Modified / Left-only / Right-only tabs only ever show confirmed results.
+- **Remote folders load the same way.** Server sessions show the root level immediately and fill in the rest of the tree as the background scan completes, instead of loading one level at a time on demand.
+- **Opening a folder comparison feels instant.** Entering a session now shows a progress skeleton right away (with a Cancel action) instead of appearing to stay on the welcome screen while the scan starts.
+
+### Bug Fixes
+- Fixed a raw "stream did not contain valid UTF-8" error when opening binary or non-UTF-8 files (for example UTF-16 text from Windows). Such files are now detected during the scan and marked as binary, and opening one shows a clear message instead of an error.
+- Fixed an uncaught "TextModel got disposed before DiffEditorWidget model got reset" error that could occur when switching between files in the diff editor.
+
+---
+
 ## v0.2.1
 
 ### New Features

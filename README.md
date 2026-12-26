@@ -29,6 +29,8 @@ A fast, local file and folder diff tool — like Beyond Compare, built for the d
 
 **Folder Compare**
 - Recursive directory diff powered by blake3 hashing — fast even on large trees
+- Full tree on open: the complete tree appears immediately, content confirmed in the
+  background (`?` until confirmed), with progress and a cancel action
 - Tree view grouped by subdirectory, collapsible
 - Status filter tabs: Modified / Left-only / Right-only / Same / All
 - Filename search with auto-expand of matching parent nodes
