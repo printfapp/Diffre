@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.0
+
+### New Features
+- **Compare Word documents (`.doc` and `.docx`).** The text is extracted from the document and shown in the regular side-by-side diff as a read-only view — indicated by an "Extracted from .docx · read-only" badge; save and copy actions are hidden. Password-protected or unreadable documents show a clear message instead of an error. Works for files and folder pairs, including mixed pairs such as `.docx` versus `.txt`.
+
+---
+
 ## v0.3.0
 
 ### New Features

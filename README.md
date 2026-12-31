@@ -20,6 +20,7 @@ A fast, local file and folder diff tool — like Beyond Compare, built for the d
 
 **File Diff**
 - Side-by-side diff with full syntax highlighting (auto-detected language)
+- Compare Word documents (`.doc` / `.docx`): text is extracted and shown read-only
 - Navigate changes chunk by chunk (↑ Prev / ↓ Next)
 - Edit both sides directly in the editor
 - Copy to Left / Copy to Right — push individual chunks between sides
