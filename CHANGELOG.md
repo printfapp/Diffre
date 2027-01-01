@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.1
+
+### Bug Fixes
+- **Fixed opening many real-world `.doc` files.** Non-standard Word files that other tools also reject now work: HTML saved inside an OLE container (common in legacy court and government exports) and plain text renamed to `.doc` (for example mail exports). Genuinely corrupt or password-protected documents still show a clear message.
+
+---
+
 ## v0.4.0
 
 ### New Features
